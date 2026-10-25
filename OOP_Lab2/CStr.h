@@ -23,6 +23,8 @@ public:
 
     int length() const;
 
-    friend std::ostream& operator<<(std::ostream& out, const CStr& value);
-    friend std::istream& operator>>(std::istream& in, CStr& value);
+    friend std::ostream& operator<<(
+        std::ostream& out, const CStr& value);
+    friend std::istream& operator>>(
+        std::istream& in, CStr& value);
 };

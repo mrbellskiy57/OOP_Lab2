@@ -8,15 +8,94 @@ using namespace std;
 
 int main()
 {
-    srand(static_cast<unsigned int>(time(nullptr)));
+    CStr a("cat");
+    CStr b(a);
+    
+    b[0] = 'b';
+
+    CStr c(5);
+
+    CStr d;
+
+	cout << a << ": " << a.length() << endl;
+	cout << b << ": " << b.length() << endl;
+	cout << c << ": " << c.length() << endl;
+	cout << d << ": " << d.length() << endl;  
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    /*srand(static_cast<unsigned int>(time(nullptr)));
+
+    int userlen = 5;
+    if (userlen > 20 and userlen != 0) { userlen = 20; }
 
     CStr random;
-    CStr byLength(5);
+    CStr byLength(userlen);
     CStr first("cat");
     CStr copied(first);
 
     cout << "Random string: " << random << '\n';
-    cout << "Random string of length 5: " << byLength << '\n';
+    cout << "Random string of length " << userlen <<":" << byLength << '\n';
 
     copied[0] = 'b';
     cout << "Original: " << first << '\n';
@@ -68,7 +147,7 @@ int main()
     {
         cout << "Entered: " << input << '\n';
         cout << "Length: " << input.length() << '\n';
-    }
+    }*/
 
     return 0;
 }
