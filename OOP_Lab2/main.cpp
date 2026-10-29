@@ -8,19 +8,78 @@ using namespace std;
 
 int main()
 {
+    srand(static_cast<unsigned int>(time(nullptr)));
+
+    
     CStr a("cat");
     CStr b(a);
-    
+
     b[0] = 'b';
 
     CStr c(5);
 
     CStr d;
 
-	cout << a << ": " << a.length() << endl;
-	cout << b << ": " << b.length() << endl;
-	cout << c << ": " << c.length() << endl;
-	cout << d << ": " << d.length() << endl;  
+    cout << "a: " << a << " length: " << a.length() << endl;
+    cout << "b: " << b << " length: " << b.length() << endl;
+    cout << "c: " << c << " length: " << c.length() << endl;
+    cout << "d: " << d << " length: " << d.length() << endl<<endl;
+
+
+    c = a;
+    d = "fish";
+
+    CStr e = a + d;
+
+    b += d;
+
+    cout << "a: " << a << " length: " << a.length() << endl;
+    cout << "b: " << b << " length: " << b.length() << endl;
+    cout << "c: " << c << " length: " << c.length() << endl;
+    cout << "d: " << d << " length: " << d.length() << endl;
+    cout << "e: " << e << " length: " << e.length() << endl<<endl;
+
+    cout << "e > d: " << (e > d) << endl;
+    cout << "d > e: " << (d > e) << endl<<endl;
+
+
+    CStr* ptr = new CStr("");
+	cout << "Enter one word: " << endl;
+    cin >> *ptr;
+    cout << "Entered: " << *ptr << " length: " << (*ptr).length()<< endl;
+    (*ptr)[0] = 'H';
+    cout << "ptr: " << *ptr << endl;
+
+    delete ptr;
+    
+	CStr s1("pear");
+	CStr s2("apple");
+	CStr s3("kiwi");
+
+    CStrArray array(5);
+    array += &s1;
+    array += &s2;
+    array += &s3;
+
+    cout << endl << "Array: \n" << array << endl;
+
+    cout << *array[0] << endl;
+    cout << *array[1]<<" length: " << (*array[1]).length() << endl;
+    cout << "Is sorted: " << array.isSorted() << endl;
+
+
+
+    
+
+
+
+
+
+    
+
+
+    
+
 
     
     
