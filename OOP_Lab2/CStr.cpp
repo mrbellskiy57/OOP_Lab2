@@ -114,30 +114,12 @@ ostream& operator<<(ostream& out, const CStr& value)
 
 istream& operator>>(istream& in, CStr& value)
 {
-    in >> ws;
+    char buffer[256];
+    in.width(256);
 
-    if (!in)
+    if (in >> buffer)
     {
-        return in;
-    }
-
-    CStr result("");
-    int ch = in.peek();
-
-    while (ch != EOF && !isspace(static_cast<unsigned char>(ch)))
-    {
-        char symbol[2] = { static_cast<char>(in.get()), '\0' };
-        result += CStr(symbol);
-        ch = in.peek();
-    }
-
-    if (result.length() == 0)
-    {
-        in.setstate(ios::failbit);
-    }
-    else
-    {
-        value = result;
+        value = buffer;
     }
 
     return in;
